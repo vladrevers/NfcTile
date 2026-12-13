@@ -10,10 +10,10 @@ A minimalist app to add an NFC tile to Android Quick Settings.
 
 ## Features
 
-- **Minimal size** - ~12 KB for NoLauncher versions
-- **System-like behavior** - blends in with other Quick Settings tiles in appearance and function
-- **No background processes** - works only when needed
-- **Works without Root** - just grant permission via ADB
+- **Minimal size** – ~12 KB for NoLauncher versions
+- **System-like behavior** – blends in with other Quick Settings tiles in appearance and function
+- **No background processes** – works only when needed
+- **Works without Root** – just grant permission once via ADB
 
 ## Overview
 
@@ -36,13 +36,13 @@ Primarily intended for AOSP-based devices (e.g. Pixel) that don’t include a na
 
 Download and install the APK by clicking its name in the table above or from the [Releases](../../releases) section:
 
-- **Regular** *(recommended for initial setup)* - required for **Android 7** and **Root** (grants permission with a single tap), and lets you easily verify that the permission is granted.
-- **NoLauncher / OneIcon / NoSubtitle** - on **Android 8+**, if you grant permission via **ADB**, you can install your preferred version right away and skip **Step 3**.
+- **Regular** *(recommended for initial setup)* – required for **Android 7** and **Root** (grants permission with a single tap), and lets you easily verify that the permission is granted.
+- **NoLauncher / OneIcon / NoSubtitle** – on **Android 8+**, if you grant permission via **ADB**, you can install your preferred version right away and skip **Step 3**.
 
 ### Step 2: Grant WRITE_SECURE_SETTINGS permission
 
 > [!IMPORTANT]
-> **Permission required for instant toggle** - allows switching NFC directly (the app's only permission). Without it, the tile will only open NFC system settings.
+> **Permission required for instant toggle** – allows switching NFC directly (the app's only permission). Without it, the tile will only open NFC system settings.
 
 #### Option 1: Root (easiest)
 
@@ -61,16 +61,15 @@ Download and install the APK by clicking its name in the table above or from the
 adb shell pm grant com.vlrs.nfc android.permission.WRITE_SECURE_SETTINGS
 ```
 
-After granting permission, you can safely turn off USB debugging, "Disable Permissions Monitoring", and Developer options.
-
 #### Option 3: Without a computer (for advanced users)
 
 If you can't connect to a PC:
 
-- **[LADB](https://github.com/tytydraco/LADB)** - local ADB over Wi-Fi
+- **[LADB](https://github.com/tytydraco/LADB)** – local ADB over Wi-Fi
 - **[Shizuku](https://github.com/RikkaApps/Shizuku)** with [aShell](https://github.com/DP-Hridayan/aShellYou) or an app to grant permissions via Shizuku
 
-After granting permission, you can safely turn off Wireless debugging, "Disable Permissions Monitoring", and Developer options.
+> [!TIP]
+> **After setup:** You can safely revoke root access, uninstall any helper apps, and turn off the settings enabled above. The permission persists across reboots and system updates.
 
 ### Step 3: (Recommended) Hide the Icon
 
@@ -92,9 +91,9 @@ Open Quick Settings, tap the pencil/edit icon, find the tile named **NFC** or **
 
 ## Usage
 
-- **Short tap** - toggle NFC on/off (if permission granted)
-- **Long press** - open NFC system settings
-- **Tap without permission** - open NFC system settings
+- **Short tap** – toggle NFC on/off (if permission granted)
+- **Long press** – open NFC system settings
+- **Tap without permission** – open NFC system settings
 
 The on/off state is shown even without the permission.
 
@@ -104,5 +103,5 @@ The source code is not published separately because the app was originally writt
 
 ## Credits
 
-- **Nfc Switcher** (lack006) - inspired the main window design
-- **Tiles** (rascarlo) - where I found out about using WRITE_SECURE_SETTINGS permission instead of root
+- **Nfc Switcher** (lack006) – inspired the main window design
+- **Tiles** (rascarlo) – where I found out about using WRITE_SECURE_SETTINGS permission instead of root
