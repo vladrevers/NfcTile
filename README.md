@@ -69,7 +69,7 @@ If you can't connect to a PC:
 - **[Shizuku](https://github.com/RikkaApps/Shizuku)** with [aShell](https://github.com/DP-Hridayan/aShellYou) or an app to grant permissions via Shizuku
 
 > [!TIP]
-> **After setup:** You can safely revoke root access, uninstall any helper apps, and turn off the settings enabled above. The permission persists across reboots and system updates.
+> **Once granted:** You can safely revoke root access, uninstall any helper apps, and turn off the settings enabled above. The permission persists across reboots and system updates.
 
 ### Step 3: (Recommended) Hide the Icon
 
